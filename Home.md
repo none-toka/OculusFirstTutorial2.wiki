@@ -1,1 +1,16 @@
-Welcome to the OculusFirstTutorial2 wiki!
+# 試行錯誤履歴
+
+[Memo](https://github.com/none-toka/OculusFirstTutorial2/wiki/Memo)
+
+# 参考情報
+
+## Oculus 関連
+
+* 開発者向け本家ドキュメント: https://developer.oculus.com/develop/
+  * [Unity での開発について](https://developer.oculus.com/documentation/quest/latest/concepts/book-unity-gsg/)
+* Oculus Integration のサンプル実行まで: [Unity＋Oculus Quest 開発メモ](https://framesynthesis.jp/tech/unity/oculusquest/)
+* スクリーンショットの Mac への取り込み: [Oculus Goでスクリーンショットを取り，Macに取り込む方法](https://murabitoleg.com/oculus-screenshot/)
+
+## Unity 関連
+
+* Unity Project の Github での管理方法: [ここら辺を参考](https://www.sejuku.net/blog/83605)
