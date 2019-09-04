@@ -15,6 +15,9 @@
 
 * Unity 公式お勉強ページ: [Unity Learn](https://learn.unity.com/)
 * Unity Project の Github での管理方法: [ここら辺を参考](https://www.sejuku.net/blog/83605)
+* 書籍
+  * Unity開発(入門): [Unityの教科書](https://www.amazon.co.jp/dp/B07TNNTTYV/)
+  * VR開発(入門): [UnityによるVRアプリケーション開発](https://www.oreilly.co.jp/books/9784873117577/)
 
 ## その他
 
