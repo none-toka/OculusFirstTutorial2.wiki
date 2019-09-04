@@ -13,4 +13,9 @@
 
 ## Unity 関連
 
+* Unity 公式お勉強ページ: [Unity Learn](https://learn.unity.com/)
 * Unity Project の Github での管理方法: [ここら辺を参考](https://www.sejuku.net/blog/83605)
+
+## その他
+
+* CLIでスクリーンショットをGIFに変換: [FFmpegで動画をGIFに変換](https://qiita.com/wMETAw/items/fdb754022aec1da88e6e)
