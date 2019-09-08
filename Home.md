@@ -1,6 +1,7 @@
 # 試行錯誤履歴
 
-[Memo](https://github.com/none-toka/OculusFirstTutorial2/wiki/Memo)
+* [Oculus Sample Framework メモ](https://github.com/none-toka/OculusFirstTutorial2/wiki/Memo)
+* [以前作成したUnity 3D プロジェクトのOculus移行メモ](https://github.com/none-toka/OculusFirstTutorial2/wiki/Memo2)
 
 # 参考情報
 
