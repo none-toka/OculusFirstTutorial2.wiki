@@ -14,3 +14,19 @@
 * リリース: [step-1](https://github.com/none-toka/OculusFirstTutorial2/releases/tag/step-1)
 
 ![スクリーンショット](https://raw.githubusercontent.com/none-toka/OculusFirstTutorial2/master/Screenshots/step-1.gif)
+
+## Step 2
+
+* 下記ページを参考に、上記以外の Sample Framework の Scene を実行。
+  * [Unity Sample Framework](https://developer.oculus.com/documentation/unity/latest/concepts/unity-sample-framework/)
+* 書いてある通りに動作しないものが結構あった。設定が悪いのか、それとも、いくつかのブログで見た、Oculus Quest のアップデートのせいなのか、、、 (TODO: 要調査)
+
+以下、実行したもののうち興味深かったもの:
+
+![スクリーンショット](https://raw.githubusercontent.com/none-toka/OculusFirstTutorial2/master/Screenshots/step-2_1.gif)
+* [CustomHands Sample Scene](https://developer.oculus.com/documentation/unity/latest/concepts/unity-sf-customhands/)
+* 細かく指の動きを制御するのに参考になる。
+
+![スクリーンショット](https://raw.githubusercontent.com/none-toka/OculusFirstTutorial2/master/Screenshots/step-2_2.gif)
+* [DistanceGrab Sample Scene](https://developer.oculus.com/documentation/unity/latest/concepts/unity-sf-distancegrab/)
+* 遠くにあるものを掴むサンプル。壁を透過して掴んだりする事例もあり。
